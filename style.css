@@ -1,0 +1,105 @@
+body {
+  margin: 0;
+  font-family: 'Orbitron', sans-serif;
+  background: #0d0d0d;
+  color: #fff;
+}
+
+.container {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero {
+  height: 100vh;
+  background: linear-gradient(135deg, #1e1e2f, #0f0f0f);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.title {
+  font-size: 4.5em;
+  animation: fadeIn 2s ease-out;
+}
+
+.subtitle {
+  font-size: 1.4em;
+  margin: 15px 0;
+}
+
+.btn {
+  padding: 15px 35px;
+  background: #00f5d4;
+  color: #000;
+  font-weight: bold;
+  border-radius: 50px;
+  text-decoration: none;
+  transition: transform 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+  background: #0ff;
+}
+
+.about, .projects, .contact {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.project-card {
+  background: #1a1a1a;
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 700px;
+  border-left: 5px solid #00f5d4;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,255,240,0.1);
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 400px;
+  margin: auto;
+}
+
+form input, form textarea {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+form button {
+  padding: 12px;
+  background: #00f5d4;
+  color: #000;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+form button:hover {
+  background: #0ff;
+}
+
+footer {
+  background: #000;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9em;
+  color: #aaa;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
